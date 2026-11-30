@@ -7,7 +7,7 @@ defineEmits(['clickLogo', 'clickTitle'])
     <img
       @click="$emit('clickLogo')"
       class="title-container__img"
-      src="../assets/mascot-winter-frog.png"
+      src="../assets/mascot.png"
       alt="Маскот проекта"
     />
     <h1 @click="$emit('clickTitle')">YoFood</h1>
